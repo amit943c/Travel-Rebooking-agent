@@ -1,0 +1,11 @@
+[
+    {"airport_code": "DFW", "min_connection_time": 45},
+    {"airport_code": "JFK", "min_connection_time": 60},
+    {"airport_code": "LGA", "min_connection_time": 50},
+    {"airport_code": "ATL", "min_connection_time": 40},
+    {"airport_code": "ORD", "min_connection_time": 45},
+    {"airport_code": "EWR", "min_connection_time": 55},
+    {"airport_code": "BOS", "min_connection_time": 50},
+    {"airport_code": "MIA", "min_connection_time": 40},
+    {"airport_code": "DEN", "min_connection_time": 45}
+]

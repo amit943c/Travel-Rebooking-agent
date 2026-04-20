@@ -1,0 +1,40 @@
+[
+  {"flight_id":"AA123","airline":"AA","origin":"DFW","destination":"JFK","departure_time":"2026-04-13T09:00:00","arrival_time":"2026-04-13T13:00:00","price":220},
+  {"flight_id":"AA201","airline":"AA","origin":"DFW","destination":"JFK","departure_time":"2026-04-13T11:00:00","arrival_time":"2026-04-13T15:00:00","price":240},
+  {"flight_id":"AA203","airline":"AA","origin":"DFW","destination":"LGA","departure_time":"2026-04-13T11:30:00","arrival_time":"2026-04-13T15:35:00","price":210},
+  {"flight_id":"AA205","airline":"AA","origin":"DFW","destination":"JFK","departure_time":"2026-04-13T12:30:00","arrival_time":"2026-04-13T16:20:00","price":205},
+
+  {"flight_id":"DL110","airline":"DL","origin":"DFW","destination":"ATL","departure_time":"2026-04-13T10:00:00","arrival_time":"2026-04-13T13:00:00","price":120},
+  {"flight_id":"DL112","airline":"DL","origin":"ATL","destination":"JFK","departure_time":"2026-04-13T14:20:00","arrival_time":"2026-04-13T16:50:00","price":130},
+  {"flight_id":"DL114","airline":"DL","origin":"ATL","destination":"LGA","departure_time":"2026-04-13T14:40:00","arrival_time":"2026-04-13T17:10:00","price":110},
+  {"flight_id":"DL116","airline":"DL","origin":"DFW","destination":"ATL","departure_time":"2026-04-13T10:30:00","arrival_time":"2026-04-13T13:20:00","price":125},
+
+  {"flight_id":"UA310","airline":"UA","origin":"DFW","destination":"ORD","departure_time":"2026-04-13T10:15:00","arrival_time":"2026-04-13T12:30:00","price":115},
+  {"flight_id":"UA312","airline":"UA","origin":"ORD","destination":"EWR","departure_time":"2026-04-13T13:35:00","arrival_time":"2026-04-13T16:30:00","price":120},
+  {"flight_id":"UA314","airline":"UA","origin":"ORD","destination":"JFK","departure_time":"2026-04-13T13:50:00","arrival_time":"2026-04-13T16:40:00","price":135},
+  {"flight_id":"UA316","airline":"UA","origin":"DFW","destination":"ORD","departure_time":"2026-04-13T11:00:00","arrival_time":"2026-04-13T13:20:00","price":118},
+
+  {"flight_id":"B6201","airline":"B6","origin":"DFW","destination":"BOS","departure_time":"2026-04-13T10:20:00","arrival_time":"2026-04-13T14:25:00","price":125},
+  {"flight_id":"B6203","airline":"B6","origin":"BOS","destination":"JFK","departure_time":"2026-04-13T15:20:00","arrival_time":"2026-04-13T16:35:00","price":90},
+  {"flight_id":"B6205","airline":"B6","origin":"BOS","destination":"LGA","departure_time":"2026-04-13T15:00:00","arrival_time":"2026-04-13T16:20:00","price":85},
+
+  {"flight_id":"AA330","airline":"AA","origin":"DFW","destination":"ORD","departure_time":"2026-04-13T10:50:00","arrival_time":"2026-04-13T13:10:00","price":105},
+  {"flight_id":"AA332","airline":"AA","origin":"ORD","destination":"JFK","departure_time":"2026-04-13T14:10:00","arrival_time":"2026-04-13T16:55:00","price":115},
+
+  {"flight_id":"DL210","airline":"DL","origin":"DFW","destination":"JFK","departure_time":"2026-04-13T12:10:00","arrival_time":"2026-04-13T16:10:00","price":215},
+  {"flight_id":"UA410","airline":"UA","origin":"DFW","destination":"EWR","departure_time":"2026-04-13T12:00:00","arrival_time":"2026-04-13T16:00:00","price":200},
+  {"flight_id":"AA410","airline":"AA","origin":"DFW","destination":"LGA","departure_time":"2026-04-13T13:15:00","arrival_time":"2026-04-13T17:10:00","price":195},
+
+  {"flight_id":"AA510","airline":"AA","origin":"DFW","destination":"MIA","departure_time":"2026-04-13T10:40:00","arrival_time":"2026-04-13T14:20:00","price":130},
+  {"flight_id":"AA512","airline":"AA","origin":"MIA","destination":"JFK","departure_time":"2026-04-13T15:35:00","arrival_time":"2026-04-13T18:30:00","price":115},
+
+  {"flight_id":"UA510","airline":"UA","origin":"DFW","destination":"DEN","departure_time":"2026-04-13T09:50:00","arrival_time":"2026-04-13T11:35:00","price":100},
+  {"flight_id":"UA512","airline":"UA","origin":"DEN","destination":"JFK","departure_time":"2026-04-13T12:05:00","arrival_time":"2026-04-13T17:10:00","price":130},
+
+  {"flight_id":"DL310","airline":"DL","origin":"DFW","destination":"ATL","departure_time":"2026-04-13T11:20:00","arrival_time":"2026-04-13T14:10:00","price":119},
+  {"flight_id":"DL312","airline":"DL","origin":"ATL","destination":"EWR","departure_time":"2026-04-13T15:30:00","arrival_time":"2026-04-13T17:55:00","price":112},
+
+  {"flight_id":"AA610","airline":"AA","origin":"DFW","destination":"JFK","departure_time":"2026-04-13T14:00:00","arrival_time":"2026-04-13T18:00:00","price":180},
+  {"flight_id":"UA610","airline":"UA","origin":"DFW","destination":"JFK","departure_time":"2026-04-13T14:10:00","arrival_time":"2026-04-13T18:15:00","price":175},
+  {"flight_id":"DL610","airline":"DL","origin":"DFW","destination":"LGA","departure_time":"2026-04-13T14:05:00","arrival_time":"2026-04-13T18:12:00","price":170}
+]

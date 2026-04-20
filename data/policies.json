@@ -1,0 +1,6 @@
+[
+  {"airline":"AA","change_fee":25,"same_day_change_allowed":true,"priority_rules":"Same-airline same-day changes preferred when available."},
+  {"airline":"DL","change_fee":30,"same_day_change_allowed":true,"priority_rules":"Elite travelers get higher rebooking priority; same-day changes allowed."},
+  {"airline":"UA","change_fee":35,"same_day_change_allowed":true,"priority_rules":"Same-day changes allowed with fee; direct routes preferred."},
+  {"airline":"B6","change_fee":40,"same_day_change_allowed":false,"priority_rules":"Lower fare changes may incur higher reissue cost."}
+]
